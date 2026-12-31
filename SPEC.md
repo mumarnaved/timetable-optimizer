@@ -3,7 +3,7 @@
 **Course:** Introduction to Artificial Intelligence, Complex Computing Problem (CCP)
 **Project option:** B01, Automated university timetable optimizer
 **Instructor:** Maryam Afzal
-**Team:** Muhammad Umar (F2024376134), Azaan Khan (F2024376114), _Member 3 (ID)_
+**Team:** Muhammad Umar (F2024376134), Azaan Khan (F2024376114), Nadir Mehmood (F2024376141)
 **Status:** Built. Numbers marked "target" are goals. Measured results are in `docs/EVALUATION.md`.
 
 ## 1. Problem

@@ -4,12 +4,12 @@ _Each member fills in their own part in their own words. Write only what you rea
 
 | | Member 1 | Member 2 | Member 3 |
 |---|---|---|---|
-| Name and ID | Muhammad Umar (F2024376134) | Azaan Khan (F2024376114) | |
-| GitHub username | mumarnaved | Azaankhan44 | |
+| Name and ID | Muhammad Umar (F2024376134) | Azaan Khan (F2024376114) | Nadir Mehmood (F2024376141) |
+| GitHub username | mumarnaved | Azaankhan44 | NADIRKHAN62 |
 | Responsible for | Data, checker, CSP solver | Utility, A* repair | Greedy, evaluation, agent, app, exports |
-| What I reviewed | `loader.py` and `checker.py` | `utility.py` | |
-| What I changed or added | Set up the repo and pushed the first files. Empty course check: the AI wrote the code, I reviewed and tested it. | Added a test for the total utility score. The AI wrote the code, I reviewed it. | |
-| What I tested | Ran `py -m pytest` myself: 72 tests passed. | Ran `py -m pytest tests/test_utility.py` myself: 5 passed. | |
+| What I reviewed | `loader.py` and `checker.py` | `utility.py` | `app.py` |
+| What I changed or added | Set up the repo and pushed the first files. Empty course check: the AI wrote the code, I reviewed and tested it. | Added a test for the total utility score. The AI wrote the code, I reviewed it. | Added our team names to the app. The AI wrote the line, I checked it in the app. |
+| What I tested | Ran `py -m pytest` myself: 72 tests passed. | Ran `py -m pytest tests/test_utility.py` myself: 5 passed. | Opened the app myself, made a timetable for the small dataset, and repaired it with room R02 closed on Wednesday: 5 classes moved. |
 
 ## Working on the project
 
