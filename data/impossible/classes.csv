@@ -1,0 +1,22 @@
+class_id,course,section_id,teacher_id,type,sessions_per_week
+C001,Artificial Intelligence,S01,T05,lecture,2
+C002,Artificial Intelligence,S01,T05,lab,1
+C003,Programming,S01,T03,lecture,2
+C004,Programming,S01,T03,lab,1
+C005,Databases,S01,T01,lecture,2
+C006,Statistics,S01,T02,lecture,2
+C007,English,S01,T04,lecture,2
+C008,Artificial Intelligence,S02,T02,lecture,2
+C009,Artificial Intelligence,S02,T02,lab,1
+C010,Programming,S02,T04,lecture,2
+C011,Programming,S02,T04,lab,1
+C012,Databases,S02,T01,lecture,2
+C013,Statistics,S02,T05,lecture,2
+C014,English,S02,T01,lecture,2
+C015,Artificial Intelligence,S03,T03,lecture,2
+C016,Artificial Intelligence,S03,T03,lab,1
+C017,Programming,S03,T02,lecture,2
+C018,Programming,S03,T02,lab,1
+C019,Databases,S03,T05,lecture,2
+C020,Statistics,S03,T01,lecture,2
+C021,English,S03,T04,lecture,2

@@ -1,0 +1,15 @@
+teacher_id,name,unavailable_slots,preferred_slots
+T01,Teacher 01,,Mon1;Mon2;Mon3;Tue1;Tue2;Tue3;Wed1;Wed2;Wed3;Thu1;Thu2;Thu3;Fri1;Fri2;Fri3
+T02,Teacher 02,Mon5;Tue2,Mon4;Mon6;Tue4;Tue5;Tue6;Wed4;Wed5;Wed6;Thu4;Thu5;Thu6;Fri5;Fri6
+T03,Teacher 03,,Mon4;Mon5;Mon6;Tue4;Tue5;Tue6;Wed4;Wed5;Wed6;Thu4;Thu5;Thu6;Fri5;Fri6
+T04,Teacher 04,,Mon1;Mon2;Mon3;Tue1;Tue2;Tue3;Wed1;Wed2;Wed3;Thu1;Thu2;Thu3;Fri1;Fri2;Fri3
+T05,Teacher 05,Tue2,Mon4;Mon5;Mon6;Tue4;Tue5;Tue6;Wed4;Wed5;Wed6;Thu4;Thu5;Thu6;Fri5;Fri6
+T06,Teacher 06,,Mon4;Mon5;Mon6;Tue4;Tue5;Tue6;Wed4;Wed5;Wed6;Thu4;Thu5;Thu6;Fri5;Fri6
+T07,Teacher 07,Tue2;Wed3;Thu1,Mon1;Mon2;Mon3;Tue1;Tue3;Wed1;Wed2;Thu2;Thu3;Fri1;Fri2;Fri3
+T08,Teacher 08,,Mon4;Mon5;Mon6;Tue4;Tue5;Tue6;Wed4;Wed5;Wed6;Thu4;Thu5;Thu6;Fri5;Fri6
+T09,Teacher 09,Thu5,Mon1;Mon2;Mon3;Tue1;Tue2;Tue3;Wed1;Wed2;Wed3;Thu1;Thu2;Thu3;Fri1;Fri2;Fri3
+T10,Teacher 10,Mon5;Tue1,Mon4;Mon6;Tue4;Tue5;Tue6;Wed4;Wed5;Wed6;Thu4;Thu5;Thu6;Fri5;Fri6
+T11,Teacher 11,Mon3;Mon4,Mon1;Mon2;Tue1;Tue2;Tue3;Wed1;Wed2;Wed3;Thu1;Thu2;Thu3;Fri1;Fri2;Fri3
+T12,Teacher 12,Tue6;Fri5,Mon4;Mon5;Mon6;Tue4;Tue5;Wed4;Wed5;Wed6;Thu4;Thu5;Thu6;Fri6
+T13,Teacher 13,,Mon4;Mon5;Mon6;Tue4;Tue5;Tue6;Wed4;Wed5;Wed6;Thu4;Thu5;Thu6;Fri5;Fri6
+T14,Teacher 14,,Mon4;Mon5;Mon6;Tue4;Tue5;Tue6;Wed4;Wed5;Wed6;Thu4;Thu5;Thu6;Fri5;Fri6

@@ -1,0 +1,127 @@
+class_id,course,section_id,teacher_id,type,sessions_per_week
+C001,Artificial Intelligence,S01,T17,lecture,2
+C002,Artificial Intelligence,S01,T17,lab,1
+C003,Programming,S01,T13,lecture,2
+C004,Programming,S01,T13,lab,1
+C005,Databases,S01,T26,lecture,2
+C006,Statistics,S01,T09,lecture,2
+C007,English,S01,T02,lecture,2
+C008,Artificial Intelligence,S02,T01,lecture,2
+C009,Artificial Intelligence,S02,T01,lab,1
+C010,Programming,S02,T18,lecture,2
+C011,Programming,S02,T18,lab,1
+C012,Databases,S02,T11,lecture,2
+C013,Statistics,S02,T06,lecture,2
+C014,English,S02,T07,lecture,2
+C015,Artificial Intelligence,S03,T05,lecture,2
+C016,Artificial Intelligence,S03,T05,lab,1
+C017,Programming,S03,T03,lecture,2
+C018,Programming,S03,T03,lab,1
+C019,Databases,S03,T08,lecture,2
+C020,Statistics,S03,T22,lecture,2
+C021,English,S03,T24,lecture,2
+C022,Artificial Intelligence,S04,T15,lecture,2
+C023,Artificial Intelligence,S04,T15,lab,1
+C024,Programming,S04,T12,lecture,2
+C025,Programming,S04,T12,lab,1
+C026,Databases,S04,T21,lecture,2
+C027,Statistics,S04,T04,lecture,2
+C028,English,S04,T28,lecture,2
+C029,Artificial Intelligence,S05,T20,lecture,2
+C030,Artificial Intelligence,S05,T20,lab,1
+C031,Programming,S05,T10,lecture,2
+C032,Programming,S05,T10,lab,1
+C033,Databases,S05,T16,lecture,2
+C034,Statistics,S05,T23,lecture,2
+C035,English,S05,T19,lecture,2
+C036,Artificial Intelligence,S06,T27,lecture,2
+C037,Artificial Intelligence,S06,T27,lab,1
+C038,Programming,S06,T14,lecture,2
+C039,Programming,S06,T14,lab,1
+C040,Databases,S06,T25,lecture,2
+C041,Statistics,S06,T06,lecture,2
+C042,English,S06,T02,lecture,2
+C043,Artificial Intelligence,S07,T22,lecture,2
+C044,Artificial Intelligence,S07,T22,lab,1
+C045,Programming,S07,T25,lecture,2
+C046,Programming,S07,T25,lab,1
+C047,Databases,S07,T16,lecture,2
+C048,Statistics,S07,T19,lecture,2
+C049,English,S07,T04,lecture,2
+C050,Artificial Intelligence,S08,T28,lecture,2
+C051,Artificial Intelligence,S08,T28,lab,1
+C052,Programming,S08,T23,lecture,2
+C053,Programming,S08,T23,lab,1
+C054,Databases,S08,T09,lecture,2
+C055,Statistics,S08,T21,lecture,2
+C056,English,S08,T07,lecture,2
+C057,Artificial Intelligence,S09,T08,lecture,2
+C058,Artificial Intelligence,S09,T08,lab,1
+C059,Programming,S09,T11,lecture,2
+C060,Programming,S09,T11,lab,1
+C061,Databases,S09,T24,lecture,2
+C062,Statistics,S09,T26,lecture,2
+C063,English,S09,T07,lecture,2
+C064,Artificial Intelligence,S10,T17,lecture,2
+C065,Artificial Intelligence,S10,T17,lab,1
+C066,Programming,S10,T20,lecture,2
+C067,Programming,S10,T20,lab,1
+C068,Databases,S10,T09,lecture,2
+C069,Statistics,S10,T02,lecture,2
+C070,English,S10,T27,lecture,2
+C071,Artificial Intelligence,S11,T06,lecture,2
+C072,Artificial Intelligence,S11,T06,lab,1
+C073,Programming,S11,T10,lecture,2
+C074,Programming,S11,T10,lab,1
+C075,Databases,S11,T04,lecture,2
+C076,Statistics,S11,T15,lecture,2
+C077,English,S11,T13,lecture,2
+C078,Artificial Intelligence,S12,T01,lecture,2
+C079,Artificial Intelligence,S12,T01,lab,1
+C080,Programming,S12,T12,lecture,2
+C081,Programming,S12,T12,lab,1
+C082,Databases,S12,T16,lecture,2
+C083,Statistics,S12,T14,lecture,2
+C084,English,S12,T03,lecture,2
+C085,Artificial Intelligence,S13,T26,lecture,2
+C086,Artificial Intelligence,S13,T26,lab,1
+C087,Programming,S13,T19,lecture,2
+C088,Programming,S13,T19,lab,1
+C089,Databases,S13,T21,lecture,2
+C090,Statistics,S13,T18,lecture,2
+C091,English,S13,T24,lecture,2
+C092,Artificial Intelligence,S14,T05,lecture,2
+C093,Artificial Intelligence,S14,T05,lab,1
+C094,Programming,S14,T08,lecture,2
+C095,Programming,S14,T08,lab,1
+C096,Databases,S14,T02,lecture,2
+C097,Statistics,S14,T03,lecture,2
+C098,English,S14,T14,lecture,2
+C099,Artificial Intelligence,S15,T07,lecture,2
+C100,Artificial Intelligence,S15,T07,lab,1
+C101,Programming,S15,T11,lecture,2
+C102,Programming,S15,T11,lab,1
+C103,Databases,S15,T21,lecture,2
+C104,Statistics,S15,T25,lecture,2
+C105,English,S15,T13,lecture,2
+C106,Artificial Intelligence,S16,T18,lecture,2
+C107,Artificial Intelligence,S16,T18,lab,1
+C108,Programming,S16,T27,lecture,2
+C109,Programming,S16,T27,lab,1
+C110,Databases,S16,T09,lecture,2
+C111,Statistics,S16,T16,lecture,2
+C112,English,S16,T28,lecture,2
+C113,Artificial Intelligence,S17,T23,lecture,2
+C114,Artificial Intelligence,S17,T23,lab,1
+C115,Programming,S17,T24,lecture,2
+C116,Programming,S17,T24,lab,1
+C117,Databases,S17,T15,lecture,2
+C118,Statistics,S17,T04,lecture,2
+C119,English,S17,T22,lecture,2
+C120,Artificial Intelligence,S18,T15,lecture,2
+C121,Artificial Intelligence,S18,T15,lab,1
+C122,Programming,S18,T25,lecture,2
+C123,Programming,S18,T25,lab,1
+C124,Databases,S18,T17,lecture,2
+C125,Statistics,S18,T16,lecture,2
+C126,English,S18,T12,lecture,2

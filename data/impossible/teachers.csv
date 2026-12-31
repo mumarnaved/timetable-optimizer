@@ -1,0 +1,6 @@
+teacher_id,name,unavailable_slots,preferred_slots
+T01,Teacher 01,,Mon1;Mon2;Mon3;Tue1;Tue2;Tue3;Wed1;Wed2;Wed3;Thu1;Thu2;Thu3;Fri1;Fri2;Fri3
+T02,Teacher 02,Mon5;Tue2,Mon4;Mon6;Tue4;Tue5;Tue6;Wed4;Wed5;Wed6;Thu4;Thu5;Thu6;Fri5;Fri6
+T03,Teacher 03,,Mon4;Mon5;Mon6;Tue4;Tue5;Tue6;Wed4;Wed5;Wed6;Thu4;Thu5;Thu6;Fri5;Fri6
+T04,Teacher 04,,Mon1;Mon2;Mon3;Tue1;Tue2;Tue3;Wed1;Wed2;Wed3;Thu1;Thu2;Thu3;Fri1;Fri2;Fri3
+T05,Teacher 05,Tue2,Mon4;Mon5;Mon6;Tue4;Tue5;Tue6;Wed4;Wed5;Wed6;Thu4;Thu5;Thu6;Fri5;Fri6

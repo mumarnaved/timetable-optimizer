@@ -1,0 +1,8 @@
+room_id,type,capacity
+R01,lecture,60
+R02,lecture,50
+R03,lecture,60
+R04,lecture,50
+R05,lecture,60
+L01,lab,50
+L02,lab,50

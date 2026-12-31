@@ -1,0 +1,64 @@
+class_id,course,section_id,teacher_id,type,sessions_per_week
+C001,Artificial Intelligence,S01,T02,lecture,2
+C002,Artificial Intelligence,S01,T02,lab,1
+C003,Programming,S01,T14,lecture,2
+C004,Programming,S01,T14,lab,1
+C005,Databases,S01,T03,lecture,2
+C006,Statistics,S01,T08,lecture,2
+C007,English,S01,T05,lecture,2
+C008,Artificial Intelligence,S02,T10,lecture,2
+C009,Artificial Intelligence,S02,T10,lab,1
+C010,Programming,S02,T01,lecture,2
+C011,Programming,S02,T01,lab,1
+C012,Databases,S02,T11,lecture,2
+C013,Statistics,S02,T09,lecture,2
+C014,English,S02,T04,lecture,2
+C015,Artificial Intelligence,S03,T13,lecture,2
+C016,Artificial Intelligence,S03,T13,lab,1
+C017,Programming,S03,T12,lecture,2
+C018,Programming,S03,T12,lab,1
+C019,Databases,S03,T06,lecture,2
+C020,Statistics,S03,T07,lecture,2
+C021,English,S03,T09,lecture,2
+C022,Artificial Intelligence,S04,T03,lecture,2
+C023,Artificial Intelligence,S04,T03,lab,1
+C024,Programming,S04,T06,lecture,2
+C025,Programming,S04,T06,lab,1
+C026,Databases,S04,T04,lecture,2
+C027,Statistics,S04,T07,lecture,2
+C028,English,S04,T08,lecture,2
+C029,Artificial Intelligence,S05,T05,lecture,2
+C030,Artificial Intelligence,S05,T05,lab,1
+C031,Programming,S05,T11,lecture,2
+C032,Programming,S05,T11,lab,1
+C033,Databases,S05,T08,lecture,2
+C034,Statistics,S05,T07,lecture,2
+C035,English,S05,T10,lecture,2
+C036,Artificial Intelligence,S06,T12,lecture,2
+C037,Artificial Intelligence,S06,T12,lab,1
+C038,Programming,S06,T02,lecture,2
+C039,Programming,S06,T02,lab,1
+C040,Databases,S06,T13,lecture,2
+C041,Statistics,S06,T04,lecture,2
+C042,English,S06,T09,lecture,2
+C043,Artificial Intelligence,S07,T01,lecture,2
+C044,Artificial Intelligence,S07,T01,lab,1
+C045,Programming,S07,T14,lecture,2
+C046,Programming,S07,T14,lab,1
+C047,Databases,S07,T06,lecture,2
+C048,Statistics,S07,T03,lecture,2
+C049,English,S07,T13,lecture,2
+C050,Artificial Intelligence,S08,T10,lecture,2
+C051,Artificial Intelligence,S08,T10,lab,1
+C052,Programming,S08,T09,lecture,2
+C053,Programming,S08,T09,lab,1
+C054,Databases,S08,T04,lecture,2
+C055,Statistics,S08,T07,lecture,2
+C056,English,S08,T11,lecture,2
+C057,Artificial Intelligence,S09,T05,lecture,2
+C058,Artificial Intelligence,S09,T05,lab,1
+C059,Programming,S09,T08,lecture,2
+C060,Programming,S09,T08,lab,1
+C061,Databases,S09,T06,lecture,2
+C062,Statistics,S09,T02,lecture,2
+C063,English,S09,T03,lecture,2
