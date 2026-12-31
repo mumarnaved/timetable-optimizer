@@ -16,3 +16,4 @@
 | 12 | Count places before searching | Backtracking would try a huge number of cases to see that 30 classes do not fit in 29 places | Let the search find out | Only catches simple shortages |
 | 13 | If A* reaches 200,000 nodes, make a new timetable | The user always gets an answer | Search until memory runs out | Many more classes move, and we tell the user so |
 | 14 | Streamlit for the app | Whole app in one Python file | React with an API | Reruns the script on every click, so results are kept in session state |
+| 15 | Keep the look of the app in `src/ui.py` | `app.py` stays about the flow, and AI code stays separate | Put all HTML in `app.py` | One more file to read |

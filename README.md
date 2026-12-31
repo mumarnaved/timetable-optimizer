@@ -71,7 +71,8 @@ Python, Streamlit, pandas, Google OR-Tools (comparison only), icalendar, matplot
 | Path | Purpose |
 |---|---|
 | `app.py`, `main.py` | App and command line |
-| `src/` | Loader, checker, solver, utility, repair, agent, exports, evaluation |
+| `src/` | Loader, checker, solver, utility, repair, agent, exports, evaluation, and the look of the app (`ui.py`) |
+| `.streamlit/`, `static/` | App theme and fonts (Poppins and Sora, Open Font License) |
 | `data/` | Small, medium, large, tight and impossible datasets |
 | `examples/` | Sample timetables, including one with planted clashes |
 | `results/` | Measured results and charts |

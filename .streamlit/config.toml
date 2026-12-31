@@ -1,0 +1,47 @@
+[server]
+enableStaticServing = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+# 60% white, 30% navy, 10% teal
+[theme]
+base = "light"
+font = "Sora, sans-serif"
+headingFont = "Poppins, sans-serif"
+primaryColor = "#0f857a"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f1f5f9"
+textColor = "#0f172a"
+borderColor = "#dbe3ec"
+baseRadius = "0.6rem"
+
+[theme.sidebar]
+backgroundColor = "#0f172a"
+secondaryBackgroundColor = "#1e293b"
+textColor = "#e8eef5"
+primaryColor = "#3fbfae"
+borderColor = "#334155"
+
+[[theme.fontFaces]]
+family = "Sora"
+url = "app/static/Sora.woff2"
+weight = "100 800"
+
+[[theme.fontFaces]]
+family = "Poppins"
+url = "app/static/Poppins-500.woff2"
+weight = 500
+
+[[theme.fontFaces]]
+family = "Poppins"
+url = "app/static/Poppins-600.woff2"
+weight = 600
+
+[[theme.fontFaces]]
+family = "Poppins"
+url = "app/static/Poppins-700.woff2"
+weight = 700

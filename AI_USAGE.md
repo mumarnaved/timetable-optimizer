@@ -12,6 +12,7 @@ The project was built first and then committed to GitHub in parts by the three m
 | Data, loader, checker | "man get up we have to do this and start" | `models.py`, `loader.py`, `checker.py`, sample data | One test for each broken rule. OR-Tools confirmed the small, medium and large data can be solved. |
 | Match with class | Uploaded our lecture slides | UCS comparison, heuristics h1 and h2, `docs/CLASS_LINKS.md` | Terms compared with the slides |
 | Solver, utility, repair, app, evaluation | "we have to complete this today because 12:00 am is deadline tonight" | The remaining code, tests and results | Automated tests, checker, brute-force comparison, OR-Tools |
+| New interface | "interface acha kare iska fully professional and with skeletoon loaders" | `src/ui.py`, new `app.py`, theme, fonts and tests | Automated tests, and clicking through the app in a browser |
 
 ## Problems found while building
 
