@@ -33,5 +33,5 @@ _Each member fills in at least one row. Write only what you really did._
 | Member | What I reviewed or tested | What I found or changed |
 |---|---|---|
 | Muhammad Umar | Reviewed `loader.py` and `checker.py`. Ran `py -m pytest` myself: 72 tests passed. | The AI wrote the empty course check; I reviewed and tested it. I set up the repo and pushed the first files. `pip` was not working on my laptop, so I used `py -m pip`. |
-| | | |
+| Azaan Khan | Reviewed `utility.py`. Ran `py -m pytest tests/test_utility.py` myself: 5 passed. | Added a test for the total utility score; the AI wrote the code, I reviewed it. My first push used the wrong GitHub login, so I signed in again with a code. |
 | | | |
