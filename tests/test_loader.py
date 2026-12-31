@@ -26,6 +26,7 @@ def test_dataset_sizes_match_spec(name, lectures, labs):
     ("rooms.csv", "R02", "R01", r"rooms.csv row 3: duplicate room_id 'R01'"),
     ("rooms.csv", "capacity", "seats", r"rooms.csv: missing column\(s\) capacity"),
     ("teachers.csv", "Mon1", "Sun1", r"teachers.csv row \d+: unknown slot 'Sun1'"),
+    ("classes.csv", "Artificial Intelligence", "", r"classes.csv row 2: course is empty"),
 ])
 def test_bad_data_names_the_file_and_row(folder, file, old, new, message):
     path = folder / file

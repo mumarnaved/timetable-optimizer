@@ -94,6 +94,8 @@ def load_dataset(folder):
         section_id = _known(where, r["section_id"], "section_id", sections)
         teacher_id = _known(where, r["teacher_id"], "teacher_id", teachers)
         kind = _type(where, r["type"])
+        if not r["course"]:
+            raise DataError(f"{where}: course is empty")
         for n in range(1, _positive_int(where, r["sessions_per_week"], "sessions_per_week") + 1):
             session_id = f"{class_id}-{n}"
             sessions[session_id] = Session(session_id, class_id, r["course"],
