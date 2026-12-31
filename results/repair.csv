@@ -1,0 +1,121 @@
+size,seed,disruption,displaced,method,status,moved,cost,generated,expanded,b_star,utility,seconds
+small,1,room R01 Wed,1,UCS (h = 0),repaired,1,1,151,2,151.0,94.2,0.0072
+small,1,room R01 Wed,1,A* h1,repaired,1,1,74,1,74.0,94.2,0.0056
+small,1,room R01 Wed,1,A* h2,repaired,1,1,74,1,74.0,94.2,0.005
+small,1,room R01 Wed,1,Solve again,solved,35,,,,,66.25,0.0771
+small,2,room R01 Mon,1,UCS (h = 0),repaired,1,1,156,2,156.0,96.12,0.0036
+small,2,room R01 Mon,1,A* h1,repaired,1,1,81,1,81.0,96.12,0.0029
+small,2,room R01 Mon,1,A* h2,repaired,1,1,81,1,81.0,96.12,0.0032
+small,2,room R01 Mon,1,Solve again,solved,35,,,,,61.58,0.0201
+small,3,room R02 Wed,5,UCS (h = 0),limit reached,,,100001,1680,,,0.7003
+small,3,room R02 Wed,5,A* h1,repaired,5,5,372,5,3.02,95.7,0.004
+small,3,room R02 Wed,5,A* h2,repaired,5,5,372,5,3.02,95.7,0.004
+small,3,room R02 Wed,5,Solve again,solved,34,,,,,67.87,0.0171
+small,4,room R03 Mon,1,UCS (h = 0),repaired,1,1,78,1,78.0,93.6,0.003
+small,4,room R03 Mon,1,A* h1,repaired,1,1,78,1,78.0,93.6,0.003
+small,4,room R03 Mon,1,A* h2,repaired,1,1,78,1,78.0,93.6,0.0028
+small,4,room R03 Mon,1,Solve again,solved,34,,,,,65.38,0.0176
+small,5,teacher T03 Fri,2,UCS (h = 0),limit reached,,,100001,2437,,,0.682
+small,5,teacher T03 Fri,2,A* h1,repaired,3,8,25968,1170,29.27,91.77,0.1464
+small,5,teacher T03 Fri,2,A* h2,repaired,3,8,8497,153,20.06,91.77,0.0946
+small,5,teacher T03 Fri,2,Solve again,solved,34,,,,,68.13,0.0339
+small,6,room L01 Wed,1,UCS (h = 0),repaired,1,3,238,4,238.0,91.89,0.0037
+small,6,room L01 Wed,1,A* h1,repaired,1,3,10,1,10.0,91.89,0.0028
+small,6,room L01 Wed,1,A* h2,repaired,1,3,10,1,10.0,91.89,0.0026
+small,6,room L01 Wed,1,Solve again,solved,35,,,,,69.69,0.0189
+small,7,teacher T02 Thu,2,UCS (h = 0),repaired,2,6,31291,479,176.39,91.36,0.1213
+small,7,teacher T02 Thu,2,A* h1,repaired,2,6,4000,63,62.75,91.36,0.0623
+small,7,teacher T02 Thu,2,A* h2,repaired,2,6,135,2,11.13,91.36,0.0031
+small,7,teacher T02 Thu,2,Solve again,solved,36,,,,,59.96,0.0182
+small,8,room R03 Thu,1,UCS (h = 0),repaired,1,2,232,3,232.0,93.38,0.0035
+small,8,room R03 Thu,1,A* h1,repaired,1,2,78,1,78.0,93.38,0.003
+small,8,room R03 Thu,1,A* h2,repaired,1,2,78,1,78.0,93.38,0.0028
+small,8,room R03 Thu,1,Solve again,solved,35,,,,,68.73,0.0199
+small,9,teacher T05 Wed,2,UCS (h = 0),repaired,2,6,48098,862,218.81,91.05,0.2761
+small,9,teacher T05 Wed,2,A* h1,repaired,2,6,3978,68,62.57,91.05,0.0151
+small,9,teacher T05 Wed,2,A* h2,repaired,2,6,129,2,10.87,91.05,0.0031
+small,9,teacher T05 Wed,2,Solve again,solved,36,,,,,66.73,0.0173
+small,10,room L01 Thu,1,UCS (h = 0),repaired,1,3,411,8,411.0,94.56,0.005
+small,10,room L01 Thu,1,A* h1,repaired,1,3,10,1,10.0,94.56,0.0031
+small,10,room L01 Thu,1,A* h2,repaired,1,3,10,1,10.0,94.56,0.003
+small,10,room L01 Thu,1,Solve again,solved,35,,,,,67.05,0.0207
+medium,1,room R05 Mon,1,UCS (h = 0),repaired,1,1,139,1,139.0,95.28,0.0266
+medium,1,room R05 Mon,1,A* h1,repaired,1,1,139,1,139.0,95.28,0.0255
+medium,1,room R05 Mon,1,A* h2,repaired,1,1,139,1,139.0,95.28,0.0258
+medium,1,room R05 Mon,1,Solve again,solved,107,,,,,68.18,0.2369
+medium,2,room R01 Mon,3,UCS (h = 0),limit reached,,,100001,872,,,0.6959
+medium,2,room R01 Mon,3,A* h1,repaired,3,4,401,3,7.01,94.32,0.0141
+medium,2,room R01 Mon,3,A* h2,repaired,3,4,401,3,7.01,94.32,0.014
+medium,2,room R01 Mon,3,Solve again,solved,104,,,,,68.46,0.1323
+medium,3,room R03 Fri,1,UCS (h = 0),repaired,1,1,524,4,524.0,95.6,0.0156
+medium,3,room R03 Fri,1,A* h1,repaired,1,1,135,1,135.0,95.6,0.0138
+medium,3,room R03 Fri,1,A* h2,repaired,1,1,135,1,135.0,95.6,0.0137
+medium,3,room R03 Fri,1,Solve again,solved,104,,,,,67.04,0.1345
+medium,4,room R03 Mon,2,UCS (h = 0),limit reached,,,100001,921,,,0.661
+medium,4,room R03 Mon,2,A* h1,repaired,2,5,8045,64,89.2,93.94,0.0423
+medium,4,room R03 Mon,2,A* h2,repaired,2,5,8045,64,89.2,93.94,0.0437
+medium,4,room R03 Mon,2,Solve again,solved,108,,,,,66.65,0.1667
+medium,5,teacher T12 Wed,1,UCS (h = 0),repaired,1,3,330,5,330.0,92.52,0.0161
+medium,5,teacher T12 Wed,1,A* h1,repaired,1,3,20,1,20.0,92.52,0.0139
+medium,5,teacher T12 Wed,1,A* h2,repaired,1,3,20,1,20.0,92.52,0.0143
+medium,5,teacher T12 Wed,1,Solve again,solved,104,,,,,66.71,0.1865
+medium,6,room R04 Wed,6,UCS (h = 0),limit reached,,,100001,846,,,0.6382
+medium,6,room R04 Wed,6,A* h1,repaired,6,6,790,6,2.83,94.41,0.0157
+medium,6,room R04 Wed,6,A* h2,repaired,6,6,790,6,2.83,94.41,0.0153
+medium,6,room R04 Wed,6,Solve again,solved,106,,,,,64.53,0.178
+medium,7,teacher T03 Thu,1,UCS (h = 0),repaired,1,3,1615,16,1615.0,91.34,0.0351
+medium,7,teacher T03 Thu,1,A* h1,repaired,1,3,22,1,22.0,91.34,0.0243
+medium,7,teacher T03 Thu,1,A* h2,repaired,1,3,22,1,22.0,91.34,0.0771
+medium,7,teacher T03 Thu,1,Solve again,solved,107,,,,,61.74,0.2414
+medium,8,room R03 Thu,1,UCS (h = 0),repaired,1,1,529,4,529.0,93.44,0.036
+medium,8,room R03 Thu,1,A* h1,repaired,1,1,129,1,129.0,93.44,0.0273
+medium,8,room R03 Thu,1,A* h2,repaired,1,1,129,1,129.0,93.44,0.0213
+medium,8,room R03 Thu,1,Solve again,solved,105,,,,,64.03,0.1581
+medium,9,teacher T10 Wed,2,UCS (h = 0),limit reached,,,100001,914,,,1.0397
+medium,9,teacher T10 Wed,2,A* h1,repaired,2,6,6850,66,82.27,92.81,0.069
+medium,9,teacher T10 Wed,2,A* h2,repaired,2,6,195,2,13.47,92.81,0.0257
+medium,9,teacher T10 Wed,2,Solve again,solved,108,,,,,64.66,0.2743
+medium,10,room R04 Thu,6,UCS (h = 0),limit reached,,,100001,867,,,0.8078
+medium,10,room R04 Thu,6,A* h1,repaired,6,6,780,6,2.82,93.38,0.0172
+medium,10,room R04 Thu,6,A* h2,repaired,6,6,780,6,2.82,93.38,0.0173
+medium,10,room R04 Thu,6,Solve again,solved,108,,,,,65.88,0.1375
+tight,1,room L01 Mon,1,UCS (h = 0),limit reached,,,100001,3712,,,0.6672
+tight,1,room L01 Mon,1,A* h1,repaired,5,13,24975,903,7.36,72.57,0.1642
+tight,1,room L01 Mon,1,A* h2,repaired,5,13,21484,711,7.13,72.57,0.1053
+tight,1,room L01 Mon,1,Solve again,solved,45,,,,,69.37,0.0094
+tight,2,room R01 Mon,5,UCS (h = 0),limit reached,,,100001,3740,,,0.7352
+tight,2,room R01 Mon,5,A* h1,limit reached,,,100001,3664,,,0.8467
+tight,2,room R01 Mon,5,A* h2,limit reached,,,100001,3557,,,0.9423
+tight,2,room R01 Mon,5,Solve again,timed out,,,,,,,10.0002
+tight,3,room R02 Fri,5,UCS (h = 0),limit reached,,,100001,4629,,,0.9536
+tight,3,room R02 Fri,5,A* h1,limit reached,,,100001,4254,,,1.0528
+tight,3,room R02 Fri,5,A* h2,limit reached,,,100001,3931,,,1.1946
+tight,3,room R02 Fri,5,Solve again,timed out,,,,,,,10.0001
+tight,4,room R02 Mon,5,UCS (h = 0),limit reached,,,100001,4226,,,0.7255
+tight,4,room R02 Mon,5,A* h1,repaired,6,11,10264,387,4.47,79.23,0.0447
+tight,4,room R02 Mon,5,A* h2,repaired,6,11,6031,210,4.07,79.23,0.0289
+tight,4,room R02 Mon,5,Solve again,solved,45,,,,,68.19,0.0187
+tight,5,room R02 Tue,6,UCS (h = 0),limit reached,,,100001,4101,,,0.6967
+tight,5,room R02 Tue,6,A* h1,limit reached,,,100001,4171,,,0.7384
+tight,5,room R02 Tue,6,A* h2,limit reached,,,100001,3765,,,0.8325
+tight,5,room R02 Tue,6,Solve again,solved,42,,,,,64.67,0.0364
+tight,6,room R02 Wed,6,UCS (h = 0),limit reached,,,100001,4117,,,1.0269
+tight,6,room R02 Wed,6,A* h1,limit reached,,,100001,3854,,,0.8818
+tight,6,room R02 Wed,6,A* h2,limit reached,,,100001,3476,,,0.6619
+tight,6,room R02 Wed,6,Solve again,solved,44,,,,,58.14,0.0451
+tight,7,teacher T02 Thu,2,UCS (h = 0),limit reached,,,100001,4028,,,0.736
+tight,7,teacher T02 Thu,2,A* h1,limit reached,,,100001,3938,,,0.7451
+tight,7,teacher T02 Thu,2,A* h2,repaired,4,12,36908,1291,13.6,74.27,0.1808
+tight,7,teacher T02 Thu,2,Solve again,solved,37,,,,,64.9,0.0318
+tight,8,room R02 Thu,6,UCS (h = 0),limit reached,,,100001,3920,,,0.689
+tight,8,room R02 Thu,6,A* h1,limit reached,,,100001,3774,,,0.704
+tight,8,room R02 Thu,6,A* h2,limit reached,,,100001,3465,,,0.7829
+tight,8,room R02 Thu,6,Solve again,solved,45,,,,,65.17,0.0089
+tight,9,teacher T03 Wed,2,UCS (h = 0),limit reached,,,100001,4743,,,0.7355
+tight,9,teacher T03 Wed,2,A* h1,repaired,4,11,42195,2237,14.07,69.29,0.2886
+tight,9,teacher T03 Wed,2,A* h2,repaired,4,11,7410,321,9.01,69.29,0.0341
+tight,9,teacher T03 Wed,2,Solve again,solved,40,,,,,61.98,0.5652
+tight,10,room R02 Thu,5,UCS (h = 0),limit reached,,,100001,4563,,,0.7639
+tight,10,room R02 Thu,5,A* h1,limit reached,,,100001,3930,,,0.7272
+tight,10,room R02 Thu,5,A* h2,limit reached,,,100001,3631,,,0.7974
+tight,10,room R02 Thu,5,Solve again,solved,46,,,,,65.2,0.0077

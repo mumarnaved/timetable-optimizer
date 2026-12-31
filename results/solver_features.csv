@@ -1,0 +1,51 @@
+seed,solver,status,nodes,backtracks,seconds
+1,Plain backtracking,timed out,2076615,2076571,10.0
+1,+ MRV,solved,48,0,0.018
+1,+ LCV,solved,48,0,0.02
+1,+ forward checking,solved,48,0,0.009
+1,+ restarts (full solver),solved,48,0,0.01
+2,Plain backtracking,solved,53,5,0.005
+2,+ MRV,solved,48,0,0.016
+2,+ LCV,solved,48,0,0.066
+2,+ forward checking,solved,48,0,0.009
+2,+ restarts (full solver),solved,48,0,0.01
+3,Plain backtracking,timed out,1787915,1787875,10.0
+3,+ MRV,timed out,280377,280332,10.0
+3,+ LCV,timed out,273768,273726,10.0
+3,+ forward checking,timed out,607731,362900,10.0
+3,+ restarts (full solver),timed out,426934,230657,10.0
+4,Plain backtracking,timed out,2163886,2163842,10.0
+4,+ MRV,solved,48,0,0.017
+4,+ LCV,solved,48,0,0.022
+4,+ forward checking,solved,48,0,0.009
+4,+ restarts (full solver),solved,48,0,0.009
+5,Plain backtracking,timed out,2032164,2032125,10.0
+5,+ MRV,solved,48,0,0.016
+5,+ LCV,solved,48,0,0.018
+5,+ forward checking,solved,48,0,0.008
+5,+ restarts (full solver),solved,48,0,0.008
+6,Plain backtracking,timed out,1478993,1478951,10.0
+6,+ MRV,solved,48,0,0.016
+6,+ LCV,solved,48,0,0.019
+6,+ forward checking,solved,48,0,0.009
+6,+ restarts (full solver),solved,48,0,0.009
+7,Plain backtracking,timed out,1782492,1782450,10.0
+7,+ MRV,timed out,225295,225251,10.0
+7,+ LCV,timed out,145367,145324,10.0
+7,+ forward checking,timed out,475536,238877,10.0
+7,+ restarts (full solver),timed out,428032,226654,10.0
+8,Plain backtracking,timed out,2139806,2139761,10.0
+8,+ MRV,solved,48,0,0.017
+8,+ LCV,solved,48,0,0.024
+8,+ forward checking,solved,48,0,0.009
+8,+ restarts (full solver),solved,48,0,0.009
+9,Plain backtracking,timed out,1798203,1798162,10.0
+9,+ MRV,solved,114,66,0.017
+9,+ LCV,solved,48,0,0.018
+9,+ forward checking,solved,48,0,0.008
+9,+ restarts (full solver),solved,48,0,0.008
+10,Plain backtracking,timed out,1646040,1645998,10.0
+10,+ MRV,solved,48,0,0.028
+10,+ LCV,solved,48,0,0.032
+10,+ forward checking,solved,48,0,0.014
+10,+ restarts (full solver),solved,48,0,0.014

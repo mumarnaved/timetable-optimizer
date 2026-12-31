@@ -1,0 +1,5 @@
+weights,chosen,S1,S2,S3,S4
+Default,3,0.532,0.888,0.789,0.781
+Teachers first,3,0.532,0.888,0.789,0.781
+Students first,3,0.532,0.888,0.789,0.781
+Course spread first,5,0.516,0.824,0.811,0.784

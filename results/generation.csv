@@ -1,0 +1,161 @@
+size,seed,method,status,unplaced,clashes,utility,seconds
+small,1,Greedy,solved,0,0,57.71,0.002
+small,1,Our CSP solver,solved,0,0,61.09,0.019
+small,1,Our full agent,solved,0,0,95.94,0.237
+small,1,OR-Tools,solved,0,0,71.66,0.164
+small,2,Greedy,solved,0,0,56.23,0.002
+small,2,Our CSP solver,solved,0,0,71.39,0.02
+small,2,Our full agent,solved,0,0,97.02,0.286
+small,2,OR-Tools,solved,0,0,67.72,0.167
+small,3,Greedy,solved,0,0,55.43,0.002
+small,3,Our CSP solver,solved,0,0,64.77,0.019
+small,3,Our full agent,solved,0,0,93.6,0.309
+small,3,OR-Tools,solved,0,0,58.75,0.157
+small,4,Greedy,solved,0,0,59.72,0.002
+small,4,Our CSP solver,solved,0,0,62.76,0.019
+small,4,Our full agent,solved,0,0,94.55,0.292
+small,4,OR-Tools,solved,0,0,69.11,0.157
+small,5,Greedy,solved,0,0,64.56,0.002
+small,5,Our CSP solver,solved,0,0,69.86,0.022
+small,5,Our full agent,solved,0,0,96.46,0.255
+small,5,OR-Tools,solved,0,0,65.88,0.173
+small,6,Greedy,solved,0,0,65.63,0.002
+small,6,Our CSP solver,solved,0,0,70.9,0.02
+small,6,Our full agent,solved,0,0,94.82,0.251
+small,6,OR-Tools,solved,0,0,70.21,0.172
+small,7,Greedy,solved,0,0,52.88,0.002
+small,7,Our CSP solver,solved,0,0,56.34,0.065
+small,7,Our full agent,solved,0,0,95.06,0.332
+small,7,OR-Tools,solved,0,0,64.27,0.273
+small,8,Greedy,solved,0,0,58.53,0.002
+small,8,Our CSP solver,solved,0,0,63.37,0.039
+small,8,Our full agent,solved,0,0,94.22,0.428
+small,8,OR-Tools,solved,0,0,75.52,0.226
+small,9,Greedy,solved,0,0,63.72,0.002
+small,9,Our CSP solver,solved,0,0,60.88,0.059
+small,9,Our full agent,solved,0,0,97.2,0.228
+small,9,OR-Tools,solved,0,0,64.75,0.162
+small,10,Greedy,solved,0,0,67.49,0.002
+small,10,Our CSP solver,solved,0,0,75.35,0.021
+small,10,Our full agent,solved,0,0,96.44,0.238
+small,10,OR-Tools,solved,0,0,70.06,0.178
+medium,1,Greedy,solved,0,0,63.79,0.008
+medium,1,Our CSP solver,solved,0,0,70.25,0.197
+medium,1,Our full agent,solved,0,0,94.63,2.242
+medium,1,OR-Tools,solved,0,0,64.32,1.223
+medium,2,Greedy,solved,0,0,60.06,0.009
+medium,2,Our CSP solver,solved,0,0,66.39,0.201
+medium,2,Our full agent,solved,0,0,93.51,2.384
+medium,2,OR-Tools,solved,0,0,67.84,1.253
+medium,3,Greedy,solved,0,0,65.18,0.009
+medium,3,Our CSP solver,solved,0,0,67.42,0.149
+medium,3,Our full agent,solved,0,0,94.09,1.983
+medium,3,OR-Tools,solved,0,0,65.29,1.179
+medium,4,Greedy,solved,0,0,62.18,0.009
+medium,4,Our CSP solver,solved,0,0,65.03,0.153
+medium,4,Our full agent,solved,0,0,94.6,2.294
+medium,4,OR-Tools,solved,0,0,70.78,1.497
+medium,5,Greedy,solved,0,0,59.13,0.009
+medium,5,Our CSP solver,solved,0,0,69.42,0.203
+medium,5,Our full agent,solved,0,0,93.35,2.238
+medium,5,OR-Tools,solved,0,0,66.19,1.207
+medium,6,Greedy,solved,0,0,60.51,0.009
+medium,6,Our CSP solver,solved,0,0,68.26,0.223
+medium,6,Our full agent,solved,0,0,96.71,2.183
+medium,6,OR-Tools,solved,0,0,66.57,1.263
+medium,7,Greedy,solved,0,0,62.12,0.01
+medium,7,Our CSP solver,solved,0,0,68.39,0.159
+medium,7,Our full agent,solved,0,0,93.16,2.293
+medium,7,OR-Tools,solved,0,0,66.56,1.243
+medium,8,Greedy,solved,0,0,59.46,0.009
+medium,8,Our CSP solver,solved,0,0,67.19,0.152
+medium,8,Our full agent,solved,0,0,94.32,2.102
+medium,8,OR-Tools,solved,0,0,67.48,1.262
+medium,9,Greedy,solved,0,0,61.47,0.009
+medium,9,Our CSP solver,solved,0,0,70.55,0.15
+medium,9,Our full agent,solved,0,0,94.64,2.062
+medium,9,OR-Tools,solved,0,0,66.43,1.312
+medium,10,Greedy,solved,0,0,62.68,0.009
+medium,10,Our CSP solver,solved,0,0,67.12,0.211
+medium,10,Our full agent,solved,0,0,93.34,2.707
+medium,10,OR-Tools,solved,0,0,65.43,1.829
+large,1,Greedy,solved,0,0,60.65,0.029
+large,1,Our CSP solver,solved,0,0,68.22,0.825
+large,1,Our full agent,solved,0,0,93.0,11.049
+large,1,OR-Tools,solved,0,0,67.73,6.071
+large,2,Greedy,incomplete,1,0,,0.031
+large,2,Our CSP solver,solved,0,0,64.8,0.91
+large,2,Our full agent,solved,0,0,91.26,10.01
+large,2,OR-Tools,solved,0,0,63.14,4.885
+large,3,Greedy,solved,0,0,59.18,0.032
+large,3,Our CSP solver,solved,0,0,66.31,1.127
+large,3,Our full agent,solved,0,0,92.91,9.033
+large,3,OR-Tools,solved,0,0,66.58,4.781
+large,4,Greedy,solved,0,0,64.07,0.033
+large,4,Our CSP solver,solved,0,0,67.61,0.882
+large,4,Our full agent,solved,0,0,91.48,8.356
+large,4,OR-Tools,solved,0,0,63.64,4.803
+large,5,Greedy,solved,0,0,62.06,0.033
+large,5,Our CSP solver,solved,0,0,66.23,0.887
+large,5,Our full agent,solved,0,0,92.32,8.472
+large,5,OR-Tools,solved,0,0,68.68,4.816
+large,6,Greedy,solved,0,0,61.07,0.032
+large,6,Our CSP solver,solved,0,0,63.6,1.044
+large,6,Our full agent,solved,0,0,92.85,8.383
+large,6,OR-Tools,solved,0,0,68.69,4.905
+large,7,Greedy,incomplete,1,0,,0.032
+large,7,Our CSP solver,solved,0,0,66.85,0.913
+large,7,Our full agent,solved,0,0,90.74,11.757
+large,7,OR-Tools,solved,0,0,65.83,5.194
+large,8,Greedy,incomplete,1,0,,0.087
+large,8,Our CSP solver,solved,0,0,69.63,0.819
+large,8,Our full agent,solved,0,0,93.35,8.761
+large,8,OR-Tools,solved,0,0,66.27,4.991
+large,9,Greedy,solved,0,0,63.61,0.093
+large,9,Our CSP solver,solved,0,0,67.42,0.81
+large,9,Our full agent,solved,0,0,93.53,8.697
+large,9,OR-Tools,solved,0,0,62.64,4.968
+large,10,Greedy,solved,0,0,62.17,0.044
+large,10,Our CSP solver,solved,0,0,67.67,0.826
+large,10,Our full agent,solved,0,0,93.61,8.618
+large,10,OR-Tools,solved,0,0,69.18,4.997
+tight,1,Greedy,incomplete,2,0,,0.002
+tight,1,Our CSP solver,solved,0,0,66.04,0.01
+tight,1,Our full agent,solved,0,0,76.36,0.07
+tight,1,OR-Tools,solved,0,0,66.34,0.079
+tight,2,Greedy,incomplete,2,0,,0.002
+tight,2,Our CSP solver,solved,0,0,65.99,0.01
+tight,2,Our full agent,solved,0,0,74.78,0.065
+tight,2,OR-Tools,solved,0,0,69.15,0.078
+tight,3,Greedy,incomplete,4,0,,0.001
+tight,3,Our CSP solver,timed out,48,0,,10.0
+tight,3,Our full agent,solved,0,0,69.11,10.108
+tight,3,OR-Tools,solved,0,0,69.06,0.064
+tight,4,Greedy,incomplete,2,0,,0.002
+tight,4,Our CSP solver,solved,0,0,71.63,0.011
+tight,4,Our full agent,solved,0,0,78.62,0.062
+tight,4,OR-Tools,solved,0,0,70.77,0.072
+tight,5,Greedy,incomplete,1,0,,0.001
+tight,5,Our CSP solver,solved,0,0,68.0,0.009
+tight,5,Our full agent,solved,0,0,72.18,0.056
+tight,5,OR-Tools,solved,0,0,64.37,0.067
+tight,6,Greedy,incomplete,3,0,,0.001
+tight,6,Our CSP solver,solved,0,0,69.98,0.009
+tight,6,Our full agent,solved,0,0,76.56,0.07
+tight,6,OR-Tools,solved,0,0,68.6,0.072
+tight,7,Greedy,incomplete,5,0,,0.002
+tight,7,Our CSP solver,timed out,48,0,,10.0
+tight,7,Our full agent,timed out,48,0,,10.0
+tight,7,OR-Tools,solved,0,0,66.58,0.075
+tight,8,Greedy,incomplete,2,0,,0.002
+tight,8,Our CSP solver,solved,0,0,61.32,0.01
+tight,8,Our full agent,solved,0,0,71.69,0.075
+tight,8,OR-Tools,solved,0,0,64.71,0.077
+tight,9,Greedy,incomplete,2,0,,0.001
+tight,9,Our CSP solver,solved,0,0,64.34,0.01
+tight,9,Our full agent,solved,0,0,74.13,0.067
+tight,9,OR-Tools,solved,0,0,64.56,0.073
+tight,10,Greedy,incomplete,2,0,,0.001
+tight,10,Our CSP solver,solved,0,0,68.5,0.054
+tight,10,Our full agent,solved,0,0,72.51,0.065
+tight,10,OR-Tools,solved,0,0,65.43,0.069
