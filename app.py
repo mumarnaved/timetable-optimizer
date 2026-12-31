@@ -21,6 +21,7 @@ SCORE_NAMES = {"S1": "Preferred times", "S2": "Few gaps", "S3": "Spread over day
 
 st.set_page_config(page_title="University Timetable Optimizer", layout="wide")
 st.title("University Timetable Optimizer")
+st.caption("Team: Muhammad Umar (F2024376134), Azaan Khan (F2024376114), Nadir Mehmood (F2024376141)")
 state = st.session_state
 
 
