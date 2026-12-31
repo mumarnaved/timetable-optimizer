@@ -32,6 +32,6 @@ _Each member fills in at least one row. Write only what you really did._
 
 | Member | What I reviewed or tested | What I found or changed |
 |---|---|---|
-| | | |
+| Muhammad Umar | Reviewed `loader.py` and `checker.py`. Ran `py -m pytest` myself: 72 tests passed. | The AI wrote the empty course check; I reviewed and tested it. I set up the repo and pushed the first files. `pip` was not working on my laptop, so I used `py -m pip`. |
 | | | |
 | | | |
