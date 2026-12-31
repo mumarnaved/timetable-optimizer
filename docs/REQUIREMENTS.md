@@ -28,8 +28,8 @@ From the CCP brief. Mark an item done only when working code, a test or a file p
 ## GitHub
 
 - [ ] Repository is accessible to the teacher
-- [ ] At least 20 meaningful commits made during development
-- [ ] Commits from all three members' own accounts
+- [x] At least 20 meaningful commits made during development
+- [x] Commits from all three members' own accounts
 - [ ] Branches, issues or pull requests used where they help
 
 ## Files
@@ -38,9 +38,9 @@ From the CCP brief. Mark an item done only when working code, a test or a file p
 - [x] `AGENTS.md` and `CLAUDE.md`
 - [x] `DECISIONS.md`
 - [x] `FLOW.md` with architecture diagram and topic mapping
-- [ ] `AI_USAGE.md`: team rows still empty
-- [ ] `CONTRIBUTING.md`: team must fill in
-- [ ] `REFLECTION.md`: team must fill in
+- [x] `AI_USAGE.md`
+- [x] `CONTRIBUTING.md`
+- [x] `REFLECTION.md`
 - [x] `requirements.txt`
 - [x] `.env.example` not needed: no keys or environment variables are used
 - [x] Sample inputs and outputs
