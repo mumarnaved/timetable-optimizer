@@ -53,3 +53,10 @@ def test_improve_keeps_rules_and_never_lowers_utility():
     better = improve(data, first)
     assert check_timetable(data, better) == []
     assert utility(data, better) > utility(data, first)
+
+
+def test_total_score_of_a_good_timetable(data):
+    timetable = {"A1": Placement("R1", "Mon1"), "A2": Placement("R1", "Tue1"),
+                 "B": Placement("R1", "Mon3")}
+    # 40 x 1 + 30 x 3/4 + 20 x 1 + 10 x 0.8 = 90.5
+    assert utility(data, timetable) == pytest.approx(90.5)
