@@ -1,0 +1,37 @@
+# AI usage
+
+We used Claude (Anthropic) to plan this project and to write its code, tests and first drafts of the documents. The team's own reviews, changes and tests are recorded in the last section.
+
+## What the AI did
+
+| Stage | Representative prompt | What it produced | How it was checked |
+|---|---|---|---|
+| Plan | "we should start from b01" | `SPEC.md` | Compared with the CCP brief |
+| Data, loader, checker | "man get up we have to do this and start" | `models.py`, `loader.py`, `checker.py`, sample data | One test for each broken rule. OR-Tools confirmed the small, medium and large data can be solved. |
+| Match with class | Uploaded our lecture slides | UCS comparison, heuristics h1 and h2, `docs/CLASS_LINKS.md` | Terms compared with the slides |
+| Solver, utility, repair, app, evaluation | "we have to complete this today because 12:00 am is deadline tonight" | The remaining code, tests and results | Automated tests, checker, brute-force comparison, OR-Tools |
+
+## Problems found while building
+
+| Problem | How it was found | Fix |
+|---|---|---|
+| Normal datasets were too easy to compare solver features | Every version solved them without backtracking | Added the tight dataset |
+| Some random orders got stuck for the full time limit | Trial runs on tight data | Added restarts |
+| The same seed could give different results in a new Python process | Code review: sets have no fixed order | Used ordered dictionaries, and added a test with two processes |
+| Valid timetables had low utility (about 66) | Compared with the greedy score (about 61) | Added hill climbing |
+
+## Strategies that worked
+
+- A written specification with acceptance tests before the code
+- A checker that is separate from the solver
+- Small cases where the right answer can be worked out by hand or brute force
+
+## What the team checked and changed
+
+_Each member fills in at least one row. Write only what you really did._
+
+| Member | What I reviewed or tested | What I found or changed |
+|---|---|---|
+| | | |
+| | | |
+| | | |
