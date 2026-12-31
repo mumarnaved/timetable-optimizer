@@ -11,7 +11,7 @@ From the CCP brief. Mark an item done only when working code, a test or a file p
 | Baseline, metrics, tests, limitations | 15 | `docs/EVALUATION.md`, `results/`, `tests/` | Built |
 | Individual defence of results | 10 | Viva | Each member must prepare |
 | Working end-to-end demo | 20 | `app.py`, `main.py` | Built, practise it |
-| Repository, commits by each member, AI usage | 10 | GitHub | Team must finish |
+| Repository, commits by each member, AI usage | 10 | GitHub | Done |
 | Individual defence of AI-assisted decisions | 5 | `AI_USAGE.md`, `DECISIONS.md` | Each member must prepare |
 
 ## Project
@@ -28,7 +28,7 @@ From the CCP brief. Mark an item done only when working code, a test or a file p
 ## GitHub
 
 - [ ] Repository is accessible to the teacher
-- [x] At least 20 meaningful commits made during development
+- [x] At least 20 meaningful commits, made on 31 December
 - [x] Commits from all three members' own accounts
 - [ ] Branches, issues or pull requests used where they help
 

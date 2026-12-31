@@ -2,6 +2,8 @@
 
 We used Claude (Anthropic) to plan this project and to write its code, tests and first drafts of the documents. The team's own reviews, changes and tests are recorded in the last section.
 
+The project was built first and then committed to GitHub in parts by the three members on 31 December.
+
 ## What the AI did
 
 | Stage | Representative prompt | What it produced | How it was checked |
